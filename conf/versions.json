@@ -6,30 +6,30 @@
 		"update": "stable",
 		"tags": "default",
 		"jcb": {"major":"4","versions":"all"},
-		"php": ["8.1","8.2"],
-		"variants": ["fpm-alpine","fpm","apache"],
+		"php": ["8.1", "8.2"],
+		"variants": ["fpm-alpine", "fpm", "apache"],
 		"profiles": ["standard"]
 	},
 	"5": {
 		"enabled": true,
-		"joomla": "5.4.10",
+		"joomla": "5.4.12",
 		"channel": "stable",
 		"update": "stable",
 		"tags": "default",
 		"jcb": {"major":"5","versions":"all"},
-		"php": ["8.2","8.3"],
-		"variants": ["fpm-alpine","fpm","apache"],
+		"php": ["8.2", "8.3"],
+		"variants": ["fpm-alpine", "fpm", "apache"],
 		"profiles": ["standard"]
 	},
 	"6": {
 		"enabled": true,
-		"joomla": "6.2.0",
+		"joomla": "6.2.2",
 		"channel": "stable",
 		"update": "stable",
 		"tags": "default",
 		"jcb": {"major":"6","versions":"all"},
-		"php": ["8.3","8.4","8.5"],
-		"variants": ["fpm-alpine","fpm","apache"],
-		"profiles": ["standard","dev"]
+		"php": ["8.3", "8.4", "8.5"],
+		"variants": ["fpm-alpine", "fpm", "apache"],
+		"profiles": ["standard", "dev"]
 	}
 }
