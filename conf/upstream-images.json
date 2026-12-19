@@ -75,27 +75,27 @@
 			}
 		},
 		"5.4.12-php8.2-apache": {
-			"index_digest": "sha256:681f2d631d7613d6cdb44b0f28d779961ca80724e7ddcd9bde7432eff44bfd7a",
+			"index_digest": "sha256:16fee87803bbafe83644a9bcd5733825de16679f6d114d368ab24ab042442353",
 			"platforms": {
 				"linux/386": "sha256:e0cde7cf84233198282298ac91dc9296c73fd4aa8b1f351cd44282062ac4bec8",
 				"linux/amd64": "sha256:e68bd10e8e58fc84e162823ebc4d5dc7bf37b33afd7e39eac3fd06f23284c92b",
 				"linux/arm/v5": "sha256:42f9ee46071100c17ca7e90b718776f9fc440853e58a534d021ecd213abd2886",
 				"linux/arm/v7": "sha256:addc159d67c7937a59e5e80f37a8b2d58f70fa702c64bcd062bf69d8d294c2ed",
 				"linux/arm64/v8": "sha256:46baa94ad8d5e1379e4dc03fdc50c44a0844522af14d080e6ac0560a6780889f",
-				"linux/ppc64le": "sha256:7b5130531bcc5884fdcc787942f937295db05eb67c82440a99a7a3579a8f2258",
+				"linux/ppc64le": "sha256:c09d908cfe9dd6c7b027abcb0050df26a618b55f35e591cbcf8f38dc768d8090",
 				"linux/riscv64": "sha256:32c28c406ff5b13174c857e498c4506bdca3f9ad0315cfe78024f3feed53c5aa",
 				"linux/s390x": "sha256:0c63f005f2045887ace3252c80db128cb49af77d0fbaa440558d7f17298db6aa"
 			}
 		},
 		"5.4.12-php8.2-fpm": {
-			"index_digest": "sha256:0dd316154fabbef4269273c2d9950478695801b1b092417575673acdfca72b6c",
+			"index_digest": "sha256:46bc9a9d1ae657bfbff86ace47d8856d402878078fb3cb3531a87acb5c3d6c05",
 			"platforms": {
 				"linux/386": "sha256:a1adf56df311355da01bb1f797f695ee71a289496b78ecec7e11b6149e264d12",
 				"linux/amd64": "sha256:808b6c79bf590ff91f0d4d99b893d73c58544130a77339471f5d894a02d1b793",
 				"linux/arm/v5": "sha256:b052cebeed0b40c4a7ef5db135005c02a561328b98e3ffd6d731bca8fe65ef59",
 				"linux/arm/v7": "sha256:4ea3e3c36206b8fb5edae43af8e6cdb8e1cf40737da8a244e5af8ad8d980ad7d",
 				"linux/arm64/v8": "sha256:356bbaea9010b7cc3ac8b7a08931c68bb781a5980847f2bd8f2e79ab2b145033",
-				"linux/ppc64le": "sha256:7c9ab8d63b95bef9eab0543fdecf4e577655e45f885933c8c456e126bfc287a0",
+				"linux/ppc64le": "sha256:74e5c18a8a2275d947fff1663b01d94440c41f0611fbd7615feb3151ba38d121",
 				"linux/riscv64": "sha256:3e60130012c742a8218da5bec16bf553f645d70cefd7ffc3597fbc94132e8c11",
 				"linux/s390x": "sha256:bb91904c784553cc8a8bf2bd5546bb823bbbea6715703e2fd9d43d232e69ba27"
 			}
@@ -114,27 +114,27 @@
 			}
 		},
 		"5.4.12-php8.3-apache": {
-			"index_digest": "sha256:5f2e056c1f2d9642475e563fceb52d1125776bbb4b6d716b110d9dfdee7a2f28",
+			"index_digest": "sha256:ef2a732e5a617c17c3520a997e5790e7274e8a619d7bc043153b1396a89c6751",
 			"platforms": {
 				"linux/386": "sha256:d25039f4c3e268c3b12d4f193137cb6f5c8e3c4e018cfe615fe8bdeb52d41875",
 				"linux/amd64": "sha256:c378a53b3d63d69451e5791307512970dbbae480f2ce2dda3427acb655a956e6",
 				"linux/arm/v5": "sha256:1ac7fbd53f563b75420f0b8b6c4bd0d646495f4708a0618418faf02f3a173c23",
 				"linux/arm/v7": "sha256:8ffe389ffe9bcb7b5b8c11e84fe36e7d1423e98fbd703c8c0cac9170f435fb1e",
 				"linux/arm64/v8": "sha256:84c59aa4ed2ecda5137a3dcc410885533b67320419ddad77b494faff558d2f67",
-				"linux/ppc64le": "sha256:9f0fcb1ba54b4c5ed617cd21924efd34089654320e1112e5230cc0cb2b0d790f",
+				"linux/ppc64le": "sha256:2e398e46b39c6a0f209835362358a776b880e7281b0e0eed2c075a14d99fe7da",
 				"linux/riscv64": "sha256:d90095ce4c6fcfb0ff8538e3d7afb1230435c0891e6093f355d11108cf10cbad",
 				"linux/s390x": "sha256:cc6f287ae132c2edf8c0b7408084174a9903321d261c6544d42406b7100ca776"
 			}
 		},
 		"5.4.12-php8.3-fpm": {
-			"index_digest": "sha256:917bdab42d9fc7c897ee52bbb5977726e018abc70e67db013f41bbfe7eddb580",
+			"index_digest": "sha256:9ae76dd639ba78d85d8e19dfc13c45e3765b81793fed4a080913a90a4001756f",
 			"platforms": {
 				"linux/386": "sha256:62f78132bc098386f2e0409f6c9266f1b6aa931f8001d380c63e0ed6ecc6efc0",
 				"linux/amd64": "sha256:f6cfc7f872452152d6ebb78196ff43ef90a8858ae70389257eab8dfdef6a73e4",
 				"linux/arm/v5": "sha256:8f92740c0b309074666512cf899acc6af68b1ad49ca6aef36e584da66dc04a4d",
 				"linux/arm/v7": "sha256:42b369f644f5c507618d535be43ba15d1d80b1c4267708e1279a2c6e2d24c839",
 				"linux/arm64/v8": "sha256:6d9c0f6c80df96d61a150804fe55cd3f7a0ddd02ee458f553c47040f82213cea",
-				"linux/ppc64le": "sha256:c32d1b0137bdbe4274ef6655946cec0877ad9f3341092e18310b74ee755a3cb2",
+				"linux/ppc64le": "sha256:f392bb5f1263b97b05539ddbb6fbde0d9e5c313eec3d31ca69d1e1f27adc3932",
 				"linux/riscv64": "sha256:baf11253b08f932e6fef6048ad2c750a347aee513c7247892c2f2c7348a7acbe",
 				"linux/s390x": "sha256:cf4281be666f9c078a779e2f343611150da207f0fe41d0a314f1ccfd7e483a00"
 			}
@@ -153,40 +153,40 @@
 			}
 		},
 		"6.2.2-php8.3-apache": {
-			"index_digest": "sha256:cef44f0de7e03581c64ac2865a8c61315c36286d1977e2cd4b9f53d558adb741",
+			"index_digest": "sha256:43b1756b6853f0f0603ba2e9efa8fbaddc9af5f533a48b02b11b6f0d8a96c391",
 			"platforms": {
 				"linux/386": "sha256:3ec6b8f5da3580f533e0e590e8f148aeb3b75a2a6146158f69cf42e9a876a4fd",
 				"linux/amd64": "sha256:4640c5a218c1b7311e7283c493ce6826ef1aace24f775a0b933d19d0cfb8b968",
 				"linux/arm/v5": "sha256:8be129bb5e0f5e8be2a3217356f5a2c328dfb1627be0de52746e5a5ccf330dc6",
 				"linux/arm/v7": "sha256:84082a161e65b72d1abee72a4d05fd860d2d253ea45d6d2ee5f934be12a11a92",
 				"linux/arm64/v8": "sha256:1974b1c179b7103f9d6926fe67f5238a0a5c2a6d892656612a539146e05b8e76",
-				"linux/ppc64le": "sha256:6a397661ea48c3b511dd247ce9448beb24dd4d3df16c5c1641b5b7634651bfcb",
+				"linux/ppc64le": "sha256:470f618479e9ff4febc38f470fa285dda923176bffc2f49276a3a2e0432ac02e",
 				"linux/riscv64": "sha256:8358cc7213831a4b2a45e78d4022d065a763dccc7cc1e7409f87ec579dc51d20",
 				"linux/s390x": "sha256:ff9ed512fa16b4db90f9334780452f8badf8914683d4ea03f0f848de4fbd5981"
 			}
 		},
 		"6.2.2-php8.3-apache-dev": {
-			"index_digest": "sha256:427c364e9b41e1ec2b4b924f3e7a008850bdb64e1f5413b2abc0889c82f454b7",
+			"index_digest": "sha256:fd59672ea0057dc4aae69807637e23b00f69d29c8e91db3cfabeb314e2942d63",
 			"platforms": {
 				"linux/386": "sha256:5ea3e2f0668b928e7bef8440a20ffab677b779a50f8d3c5f923a617a31bd26b9",
 				"linux/amd64": "sha256:f0c632ee0af621a18a342ef77b151a147f13b3a17cae1fd55e42e21077f413b2",
 				"linux/arm/v5": "sha256:e65a6aa2c03f00c127ff1e4003b95fc00b9a5a57b0024faa2f28138ceaf0c67a",
 				"linux/arm/v7": "sha256:51b9d8ef0a3b5814b753d836bde1bf47ff61e800633a64ee1d6c283861a6bc22",
 				"linux/arm64/v8": "sha256:c5a5fcd037e91015be652776ed63a93c4021bbdf8f1a1fcf35c2416fb26bc125",
-				"linux/ppc64le": "sha256:4ea3187d96ef815bf1e366dc0fec112be629c95e6b1d260921b0bc60c1e29acf",
+				"linux/ppc64le": "sha256:ef358d871e3452fb1907edc3d219d7143b3d5891d8f79690934894fa4f58e08d",
 				"linux/riscv64": "sha256:737020ddfbcd34ced106317bfb868a2ef1bd4135f684e83ccd5561ff9b404d27",
 				"linux/s390x": "sha256:7ea4cc72e5f5502c8a4a572cb5f979cf002ccec810d145021096ab4e0fc50210"
 			}
 		},
 		"6.2.2-php8.3-fpm": {
-			"index_digest": "sha256:e9a12e3685505159face89623cf14ea085592742815395cd0280132608cffc58",
+			"index_digest": "sha256:1d65af4afaed2ca3d9462952e9c0c3826603fb49eff5dc30f7469146e654d185",
 			"platforms": {
 				"linux/386": "sha256:5964cd4283fd5f6ceca86972e3c9033eb987cae4e1fd017835e453933e1ac54e",
 				"linux/amd64": "sha256:e388868f1bce2e1d971b46984dc2deb48531e1703213e55d58a6aa929802dd2e",
 				"linux/arm/v5": "sha256:236f4ec72609a458eb9faff9d2aaf37b82cb7ce1574109df9494e90fa399b1b2",
 				"linux/arm/v7": "sha256:e470168349385584c22e165c16515fb6850d1bb61afebc375167c93e6013b933",
 				"linux/arm64/v8": "sha256:d3c84a02593d7740659a6cc176f305455d1130c67665cdf1d37eaeba5495e667",
-				"linux/ppc64le": "sha256:34d01297cccb30f2b490fa6804b834c1fb7abd237324672a232ec2e7103a8133",
+				"linux/ppc64le": "sha256:55e7de11c3fefd4ffdb4ecd33832ad736993ada833286672bbc92ec55be1e12e",
 				"linux/riscv64": "sha256:fc5cf029fc8e804b0d5b24b93d406c33dc6eb1e246f55d20b26fab806e215369",
 				"linux/s390x": "sha256:c903027b3e706e47f3b84cbdf832ddd2c51540fcc54c988483dfe1d7243f56f3"
 			}
@@ -218,27 +218,27 @@
 			}
 		},
 		"6.2.2-php8.3-fpm-dev": {
-			"index_digest": "sha256:87435d754bb38e5d475abcc9ff405ada172aefe52656ae25acbdedb9db2c506b",
+			"index_digest": "sha256:7554c09b3785cabd567152308302a4dc2511f07595128595e145c6cb5c76833a",
 			"platforms": {
 				"linux/386": "sha256:8e70f748304dff0db013f883156ece8b5cb7734d90a26230df863f2995183b23",
 				"linux/amd64": "sha256:1bc62f2852ab32c58a4d8ab93910d44462b6d8ddf74256db2a35a43cd5ac6c85",
 				"linux/arm/v5": "sha256:736fa64cb458a63ef433350d8f7ddbaa393b218a4aec6bfa99a9a57656b554b5",
 				"linux/arm/v7": "sha256:c9854a8a247edf43a49dc51d70754d127f95ef486b26ca4a37dbbe81cbe22f10",
 				"linux/arm64/v8": "sha256:d22fc5ca2f90810163ecc0139a35cbb26363236521506fba88a62c4f61d01d1a",
-				"linux/ppc64le": "sha256:235a15c97e70223296df2fd6d74e322c54f286bb7266edce60a0fc9037b48f74",
+				"linux/ppc64le": "sha256:6e722aa54790f203728efa4c4cc3a7181807839fe49e44e1b552c87d0aa2c73e",
 				"linux/riscv64": "sha256:62bf2eb117b76e02aa6363b3d1767e96cd7530d81a4cd1cd16cb563fa20ec9b6",
 				"linux/s390x": "sha256:2e238174be9b43452cf632de6d52441520158dd5ea76d83cfffbe2bc008816b8"
 			}
 		},
 		"6.2.2-php8.4-apache": {
-			"index_digest": "sha256:72d841dd74b476804334cc350fb91bf903d4c6637ac8ee3e581965abbffbc666",
+			"index_digest": "sha256:3cf32db257d49ed3927a11964468022c1a2a6107c1a22cd404bd409895a82e7b",
 			"platforms": {
 				"linux/386": "sha256:df1e5fd1e291ab401707472caa64db08fccca4ba35d9aa4c26ed1207fa83bc6b",
 				"linux/amd64": "sha256:b1d7812a8b573a094ab21668c9dd135dbadee2b465ebf509b10bb3d03396dde7",
 				"linux/arm/v5": "sha256:e34d191cebcc977acbd1cb4651484dc25ef1fc1d79286ea6853ccbb9cff4cd8a",
 				"linux/arm/v7": "sha256:e351d7f13510975d9416816edbcf241e03d8afd4c621a83a90c31277c9cac26c",
 				"linux/arm64/v8": "sha256:c3a15e66f8b4934e81826f5cf05c1dce881f6a208760c76ac419c4b79d34b750",
-				"linux/ppc64le": "sha256:ef1d2d3edc974a74555ef86793a4aaa154ad52d8cac23e8b8b53aca874a5751e",
+				"linux/ppc64le": "sha256:aca5c5c88ee444a65d9a2012a51c0297884c4f84e3b948f669aae06acc8e835a",
 				"linux/riscv64": "sha256:b76ce06acf9e40a9dd5e8f5268478f3f4a9fe6d32a3c51f4a53cf7fe7d592742",
 				"linux/s390x": "sha256:48fe9f3be83c4572981db7005c1295a6ab5123b6a1b3a65936576a392ac2622f"
 			}
@@ -257,14 +257,14 @@
 			}
 		},
 		"6.2.2-php8.4-fpm": {
-			"index_digest": "sha256:ba9ebe3d10fccfa38ab99480d0aafca2d404873155afa0d7ac94bf0c88b0bf17",
+			"index_digest": "sha256:06bbbc2817601d5e2dffe0ab72278a4b6e45f8e94d22db1559198f4180fd89ec",
 			"platforms": {
 				"linux/386": "sha256:6c988e0810826d1a1382db0ccce2f658f52c979d2e060ddb3d1546cf748c45ba",
 				"linux/amd64": "sha256:ad7f9300cf137b32ac8d4ffc03d4466282f21d06bec1ba708e8c59d5d9173352",
 				"linux/arm/v5": "sha256:62020e47fa1ea23342e2aa3f9831763a97ea913c26929f09298dd45a0d6c4d2e",
 				"linux/arm/v7": "sha256:bab6057c601b7108f885276abbe86c3d64edc524c1c253389928b1a10bef867a",
 				"linux/arm64/v8": "sha256:da4bb1be689e4819ee384389343750853ce03dfd1686a0b8eae0e24567966ba3",
-				"linux/ppc64le": "sha256:9aa06ef8cca18424bc776b0ef83f9a99c52a8d20ca3e901d9f428915c6a86163",
+				"linux/ppc64le": "sha256:a612e7d4567feace80eb96a4c8043e4b050e1627b650bf5f92a8744e1d13a4f7",
 				"linux/riscv64": "sha256:df6c236aa2506cada11967f49d62c8b2d9ea843909c9ddea0b06841eb29f7052",
 				"linux/s390x": "sha256:c2940842b4a396d1257bb585aec1e390f0811cd0c87db1f2a12a4bcfcf23d029"
 			}
@@ -309,14 +309,14 @@
 			}
 		},
 		"6.2.2-php8.5-apache": {
-			"index_digest": "sha256:e71c9ce4f8f25eb7f179607b51257c4bfd29412875be2899391cf5a67fac735c",
+			"index_digest": "sha256:1736159995862ad825067a2fe4a242178a3cc426659403f7cc25c7afb20c23d9",
 			"platforms": {
 				"linux/386": "sha256:85b5b89f1b7ecb21682940ac926d8a5205334e77e5ce568a8fc4397644f7be26",
 				"linux/amd64": "sha256:0575dba4d868aa623a8d68a99e71cb192779ac6c295aee32528b8e075f1fbe66",
 				"linux/arm/v5": "sha256:713a39e83b6eedca75ad2a647f16585820e8eee3bec7df8d6a650efa04c72059",
 				"linux/arm/v7": "sha256:70b5383362f295efd24c8b9c4d6fb377d56f9e25da9fef19d44367a1688886b9",
 				"linux/arm64/v8": "sha256:72d271bee7d451d07236c87d1ae56cf0409f594f59df7cffbd7a45fadc7842ad",
-				"linux/ppc64le": "sha256:80a84b27f0c968e58e93b8e888a809ee3edfa7fffd96b7d1d067b06c0137b244",
+				"linux/ppc64le": "sha256:1154e5d9bf823192f59bba924e97841495eae33286a30ec4d22042ee1a66e0a9",
 				"linux/riscv64": "sha256:5da9d3af6954240cde3495100c2ef77d2390480d8ba1b02010697e1623c295da",
 				"linux/s390x": "sha256:5091959bc5f4a926a5b46c43074bafbe449cca69faa20b251319459e32b3ab2e"
 			}
@@ -335,14 +335,14 @@
 			}
 		},
 		"6.2.2-php8.5-fpm": {
-			"index_digest": "sha256:e3e42380da4ee0c0795ea7750332a75576d3ab7bc40bd3187c4c3c69d8110dba",
+			"index_digest": "sha256:d7c2fb44b68af2ea3ca2cb50f918672ad895ad783053d3055fcaa7d7a30809c7",
 			"platforms": {
 				"linux/386": "sha256:9b8aa2cc44d8d6affd76f342e113b0b3dabaf9b2b0ba87fe019e09ae6bc87d00",
 				"linux/amd64": "sha256:753fb7209d4b47df25d2e6ece093027b8882e954fa66a3b5593246ae2653beea",
 				"linux/arm/v5": "sha256:047c8fd4bae8c3852a9089e640ac88945b4511d336cc6fd9e6db4041b033bdb9",
 				"linux/arm/v7": "sha256:611880bc55f484dbe8f4278b3ef54f348b15378ca078dfbeb9420f9c5dad154c",
 				"linux/arm64/v8": "sha256:9fe3b1c44e456dd406702d3e39824ae487e90ec08f2d248438e5c5fa0d0ce0d6",
-				"linux/ppc64le": "sha256:2c41b96cf3bda81bb5a7088432befdf67bd0ef4e7d86df104690a72e4013ab67",
+				"linux/ppc64le": "sha256:0ee6e9dc3e3d9c1a040243524fa8c435359626b155750f2fe0022ea1d9f02aaf",
 				"linux/riscv64": "sha256:2a8d68140e136464c519a2171cfd36a263b730e1816d7c61c65bc40cf6a9d122",
 				"linux/s390x": "sha256:0b62b8bd9bdff206e9eb07938036842982fa4c686dd373054bc32b538a17cb65"
 			}
