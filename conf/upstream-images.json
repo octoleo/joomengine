@@ -101,7 +101,7 @@
 			}
 		},
 		"5.4.12-php8.2-fpm-alpine": {
-			"index_digest": "sha256:e1875435475f7c8849c93617d2dc1e294f347a36235a14b2d8801b7a046f9684",
+			"index_digest": "sha256:39faae609dad487b280fd5bf43548beb805660cfbd9d0ddb0fa2fb919990fce6",
 			"platforms": {
 				"linux/386": "sha256:09538b0a8b126170f495244e279c17e2775e295869e1ddf745458d9556e38b3b",
 				"linux/amd64": "sha256:d1cb75edc6eb833d756af64aee1d5f2c768665d1dae54d6894ad4986c900cb0a",
@@ -109,7 +109,7 @@
 				"linux/arm/v7": "sha256:521fb224a3c2b9c4a746ea7d974847ecdb7983fad7890700ab91f93c3c2d5aa2",
 				"linux/arm64/v8": "sha256:6e88ba6aa1429f9e3ce88a931c613420b283b7356048648700a7f31f01ec93ae",
 				"linux/ppc64le": "sha256:f60f35f633118e94b369717900b091d77438d5c5b8fb4acfd9408186541a6d9f",
-				"linux/riscv64": "sha256:e39edc2cdfa19dbc3b912c89fa6022b07185a05a27c363ae31d5aece47c50998",
+				"linux/riscv64": "sha256:a24728ad7be44ac2cfe566b2a9b1259f0c138106b893f764bb2c82db091942a0",
 				"linux/s390x": "sha256:5a7d5aa09c91a568bba922c8525ef763c0ba1b566b947751242be203f466485e"
 			}
 		},
@@ -140,7 +140,7 @@
 			}
 		},
 		"5.4.12-php8.3-fpm-alpine": {
-			"index_digest": "sha256:fce3f2fd06fac96e5ccbe0eab927a8b0c9fac4b7c06b551ca64f78083f8df9c3",
+			"index_digest": "sha256:94c6a2d1da7fbaa2ea515c9002e3b4538a1e62a84c142a3a6d5beb709241e6de",
 			"platforms": {
 				"linux/386": "sha256:78fbac05bc273c134a8b101c5093dbf1b3d380b15f51b5f2d48e79f30cf77904",
 				"linux/amd64": "sha256:3c51ce827dea3f10b9db5be1f48c69afffeb6dc3686c196d02accb76041a8fe1",
@@ -148,7 +148,7 @@
 				"linux/arm/v7": "sha256:d08486f6db1e4c1f7eb14260d8dcfa41db988f51ddb83629088faccfeb9b30e1",
 				"linux/arm64/v8": "sha256:b64f5679b859451aff83d3e0f56200efcba43383ed06692eb8f2ff5970618018",
 				"linux/ppc64le": "sha256:209120d1ce7f00aef5d099b764ec2d32a498b8c3fe0907bbebec5cbf06ee35e4",
-				"linux/riscv64": "sha256:a25236d564f1431f6a94d02b92d8558e31cfb910bdd18a59d64eaa1b42c994f2",
+				"linux/riscv64": "sha256:bffe6512dc016991a358468a0e8e3ce941c5fcce22adc090866a14bcd0d7d33f",
 				"linux/s390x": "sha256:081551fd4bc8ef73b5708bed5b13de217705ff88a19f89e6872cf66e04cae5e5"
 			}
 		},
@@ -192,7 +192,7 @@
 			}
 		},
 		"6.2.2-php8.3-fpm-alpine": {
-			"index_digest": "sha256:c5d1e7e6af710f0751126e53d2f96f84da6d440296e84ffa61bfdec1ba3ed1a6",
+			"index_digest": "sha256:5ee3d76fe950be4c11f3231e1ec20f6ddffe3123ab75349048b9638ca2115654",
 			"platforms": {
 				"linux/386": "sha256:c2ea10e27f27ba97703ac6453d5d1b054541acf9f98049f243cbccfad61d357c",
 				"linux/amd64": "sha256:7a2c1764ce149258f23196c5aa6c18a6eb73512cfb1c3fd043cedc878d59cd9c",
@@ -200,7 +200,7 @@
 				"linux/arm/v7": "sha256:a6ee6f92db947970003c8393cb565f70ec000a71212fc1f03ec27edf15148352",
 				"linux/arm64/v8": "sha256:d02bc885081ea41a3432b0dd74d44a5d541fb69302b3c47fd8b959132523bf56",
 				"linux/ppc64le": "sha256:cd38e69994e5e81a0c3851f5183a7e521656ca411643a9b2fbbd1f968873ee3a",
-				"linux/riscv64": "sha256:0731017e067a865c1157c5daf0307af454ba388c63381bdb19e43ca1f2be4c8c",
+				"linux/riscv64": "sha256:4423b4b8ce0dfe37d41e66ffde1abf79934b7fbfed937bd080127f4a6fd3a7d4",
 				"linux/s390x": "sha256:155bfb1a056a4cde75cd78ec50a81ab3e5ef057d7141aeb1dad0da70a7849007"
 			}
 		},
@@ -270,7 +270,7 @@
 			}
 		},
 		"6.2.2-php8.4-fpm-alpine": {
-			"index_digest": "sha256:f688c74fdd5249f1041b2bd0b3eee2093fb049591f825fd25e344370659bfc5f",
+			"index_digest": "sha256:61d14069d01ed70ffe7f5cfc81af30f3c1e832ffc0b836e311c9c22b41dddd15",
 			"platforms": {
 				"linux/386": "sha256:f9500a25cb9ee89e7435034c3925cec613cafa74c410d2ef4de00327a8959b11",
 				"linux/amd64": "sha256:169a5ab4cde0587aef6d441bd29148147ce9ce7eaae28e35ef854638fcf9a6d9",
@@ -278,7 +278,7 @@
 				"linux/arm/v7": "sha256:a4e7a28c7e25cdb3bc37dfdb36db13f8cdcfc685450a9639eb6c3e7ff810d574",
 				"linux/arm64/v8": "sha256:dedcabbb13804579e352c86f4d98bc5bc00bd252d1c48ba7cdf3121934eb5f88",
 				"linux/ppc64le": "sha256:12ed968669e25395669fcfc9cab14de7f0502d6911ce34808b8dd73ee8859f06",
-				"linux/riscv64": "sha256:0a6aefba7b8076d3bfea55f285dcc91411e8061b131bde06f0591deff7f6451b",
+				"linux/riscv64": "sha256:fb1fbc99ebd4ce0140ef25a9cd240496f3be0af3d15634098e1270d092c4b17a",
 				"linux/s390x": "sha256:b3163b591ee4bfece887cc7618067c15b61a171ed003f8a97fcdb3007d9d2dbb"
 			}
 		},
