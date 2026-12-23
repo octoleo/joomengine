@@ -205,7 +205,7 @@
 			}
 		},
 		"6.2.2-php8.3-fpm-alpine-dev": {
-			"index_digest": "sha256:1b40b4a442259cf9d5242c47262dee632d605d04c4ddd4ecc73e38deb431152e",
+			"index_digest": "sha256:6e3622051a447e02a39e444f03274b5ad7e241c94040088338bdf1009234968b",
 			"platforms": {
 				"linux/386": "sha256:29e910e0ac1d9068e6a3ceef37a454b377e75d64a2b17bb33106e26cca26724f",
 				"linux/amd64": "sha256:99d770f74891217518f0de465cdb312a391ea512ee88daf94e8cd26bf7c2e897",
@@ -213,7 +213,7 @@
 				"linux/arm/v7": "sha256:7a6466c47de160ac83244f8da166075c254251e63633a05ec02040fc3d1a85ad",
 				"linux/arm64/v8": "sha256:3a32b49607cc66bd11710796b7c17a8cbd5cd7270b3157ed038f14ed9ce7a83c",
 				"linux/ppc64le": "sha256:4d1b86465971db476ebe6b94168ac0114abfd70dfa2cb6bf65d6a401c7471fa6",
-				"linux/riscv64": "sha256:d2d985ad8715c2812fbe6be012854b9b99535e86d558c993c8d97a7e0fdf55ca",
+				"linux/riscv64": "sha256:05e27eb8956efdcc9a7bd8d3c493711731754b57955a1ca97490d24c2b130833",
 				"linux/s390x": "sha256:cbb1ed84485348527c50eadc8326cff7786ab2239a032925f4179738512d4ce2"
 			}
 		},
@@ -283,7 +283,7 @@
 			}
 		},
 		"6.2.2-php8.4-fpm-alpine-dev": {
-			"index_digest": "sha256:62dfd411930525f4789c7493b71f362dbef7295d1b725f7806af9ad18c066fd3",
+			"index_digest": "sha256:8c299f1e00d8efd45e2c3319bcbc8eabd52ae90c661ea3eeb04aabc5db1f94be",
 			"platforms": {
 				"linux/386": "sha256:427009ad05266c7dcd92e92063465c0195813e11b6a91e1c125601f5ad4a9910",
 				"linux/amd64": "sha256:65c65e381aa3e6680b579e5418867ce8434a1fd6491f4d42a14cf28d1b123c83",
@@ -291,7 +291,7 @@
 				"linux/arm/v7": "sha256:2be6ad5e98d115d42e34326e111ecf382a32db1545dbb3e0df50ebc7dff074e6",
 				"linux/arm64/v8": "sha256:5d184faafd46915769c2792c45b2eabaa9a7f9587e4e0aa100b72856087ee9fb",
 				"linux/ppc64le": "sha256:afa7628c4ad79946e04138b890ca7e2f624941723645b4a0115d91c644f52ef6",
-				"linux/riscv64": "sha256:d5fee0e5f5f699ee7e5768b2a9b5970133f28bd22fad1983c5187513afbbcebd",
+				"linux/riscv64": "sha256:dd4bb6931d4bef8d78c271354f2590106103ab263e82c9b5113a3dafaa29fcc6",
 				"linux/s390x": "sha256:3cc19d30d2ffec2c644cca493ac839a3d545ad307a1f4651a5a6146c93772a94"
 			}
 		},
