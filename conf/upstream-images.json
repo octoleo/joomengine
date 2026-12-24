@@ -348,7 +348,7 @@
 			}
 		},
 		"6.2.2-php8.5-fpm-alpine": {
-			"index_digest": "sha256:5e125797c6f0a8b3ad6a5d2c0091710d7be296962247b50c67686f43248d5b73",
+			"index_digest": "sha256:f30ed0920d5ec15a3fbd31902fada18bee8f1a9b7c72409cebb16d13e667f1b2",
 			"platforms": {
 				"linux/386": "sha256:ecd4379f9df75d91746ab3fef459bce562e9ad1f913f4497cb86a0a2a9a663fc",
 				"linux/amd64": "sha256:4f2e326a186092b4ac74e9b38ba39181a0029883fb84a96a3c84cd39ea58325a",
@@ -356,7 +356,7 @@
 				"linux/arm/v7": "sha256:3137185c61fd132814c539691bd832016bbcbf99fcfbe3ffda0bdad233be473c",
 				"linux/arm64/v8": "sha256:9a2df447b254ba4f22e01e7251d1292e3fe29f7ae2bb14b0f78b098148acd348",
 				"linux/ppc64le": "sha256:5f468f3998b08960b50b01a765be6288df0756ff368f14d27a5287ff3c3b6c82",
-				"linux/riscv64": "sha256:de35c6ab3b4208ef740070e179f508b927c3fec180d7e6f0e3cba02ff6408146",
+				"linux/riscv64": "sha256:f38b0cdb45423b5c7fc493cb39df1c960e9a25b59d17b794069bbbeee038cba9",
 				"linux/s390x": "sha256:247ab13a3be90e0a9d4c9d7a3fee73e3d70bf0c285a5652f586ffb811c431668"
 			}
 		},
